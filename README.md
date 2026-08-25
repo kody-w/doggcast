@@ -13,3 +13,6 @@ recompute any video's SHA-256 and match it against its cast frame.
 agreeing, a forgery bouncing off the math, and the public network that proves the whole
 approach around the clock. The inspection room for RapterBox Attest
 ([who it's for — and not for](https://rapterbox.com/invite)).
+
+Film size note: GitHub caps single files at 100MB — a cast larger than ~95MB must be
+split into parts (part frames on the same cast chain) or hosted via Releases.

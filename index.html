@@ -73,7 +73,7 @@ video hashes chained in <a href="casts/">casts/</a> · built on
 <script>
 (async function(){
   try{
-    const o = await (await fetch("https://kody-w.github.io/dogg/orient.json")).json();
+    const o = await (await fetch("https://raw.githubusercontent.com/kody-w/dogg/main/orient.json")).json();
     const w = o.world.data;
     document.getElementById("live").innerHTML =
       `tick <b>${o.tick.seq}</b> · <span class="ok">sealed</span><br>`+
