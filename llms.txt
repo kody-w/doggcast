@@ -1,0 +1,3 @@
+# doggcast
+
+> Films as verifiable casts on the DOGG network. Player: see Pages. Cast chain: casts/HEAD.json — each frame carries the video sha256 + publish tick. Protocol: https://github.com/kody-w/dogg/blob/main/PROTOCOL.md

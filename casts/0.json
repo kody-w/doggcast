@@ -1,0 +1,22 @@
+{
+  "spec": "rapp/1",
+  "kind": "cast.video",
+  "stream_id": "cast:@kody-w/doggcast",
+  "seq": 0,
+  "utc": "2026-08-25T21:23:02.900Z",
+  "payload": {
+    "title": "The Machine — decision-time verification, live",
+    "description": "The inspection room for RapterBox Attest: independent observers agreeing, a forgery bouncing off the math, and the public network that proves the approach around the clock. Every screen is a live system.",
+    "file": "videos/the-machine.mp4",
+    "bytes": 35063247,
+    "sha256": "2b1f3a36ff2a931f875d6fe1f50f363b5c59e71cb83c31e4c42fde119704bdfb",
+    "tick": 102,
+    "tick_frame": "678bbd999238f40b42ef9cb85b8203a0642c3e36433fbe81bdbefa9148a733d3",
+    "published_utc": "2026-08-25T21:23:02.900Z"
+  },
+  "payload_hash": "cdc60a20b63dcc81432da8b5c781b11a5df56cdb2cdd16eb09ad1c54893fdaff",
+  "prev": null,
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "2d796f039a53cea4f5cd7244ebe0a99aebb8160610598b1d1d9a7b760ba53c35"
+}
